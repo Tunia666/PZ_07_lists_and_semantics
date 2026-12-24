@@ -1,5 +1,97 @@
-body { margin: 0; font-family: Arial, sans-serif; background: #f7f7f7; color: #222; }
-.page { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
-.items, .steps { padding: 20px; background: white; border: 1px solid #ddd; }
-.quote { margin: 28px 0; padding-left: 18px; border-left: 4px solid #555; font-style: italic; }
-.event-date, .contacts { margin-top: 12px; }
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #141414;
+  background-color: #f7f7f4;
+}
+
+.event {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e2e2dc;
+}
+
+.event__title {
+  margin: 0 0 16px;
+  font-size: 36px;
+}
+
+.event__lead {
+  margin: 0 0 28px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+}
+
+.event__section {
+  margin-bottom: 28px;
+}
+
+.event__subtitle {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.event__items,
+.event__steps {
+  margin: 0;
+  padding-left: 24px;
+  line-height: 1.7;
+}
+
+.event__item,
+.event__step {
+  margin-bottom: 6px;
+}
+
+.event__quote {
+  margin: 28px 0;
+  padding: 20px 24px;
+  border-left: 4px solid #6c5ce7;
+  border-radius: 0 12px 12px 0;
+  background-color: #f4f2ff;
+}
+
+.event__quote-text {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.event__quote-footer {
+  font-size: 14px;
+  color: #4a4a4a;
+}
+
+.event__cite {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.event__date {
+  margin: 24px 0 8px;
+  font-size: 16px;
+}
+
+.event__time {
+  font-weight: 700;
+}
+
+.event__contact {
+  margin: 0;
+  font-style: normal;
+  font-size: 16px;
+}
+
+.event__email {
+  color: #6c5ce7;
+  text-decoration: underline;
+}
