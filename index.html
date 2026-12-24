@@ -3,30 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Памятка участника хакатона</title>
+  <title>Городской фестиваль</title>
   <link rel="stylesheet" href="./styles/style.css">
 </head>
 <body>
-  <main class="page">
-    <h1>Памятка участника хакатона</h1>
-    <h2>Что взять с собой</h2>
-    <div class="items">
-      <div>Ноутбук и зарядное устройство</div>
-      <div>Наушники</div>
-      <div>Документ</div>
-      <div>Бутылка воды</div>
-    </div>
+  <main class="event">
+    <h1 class="event__title">Городской фестиваль</h1>
 
-    <h2>Порядок регистрации</h2>
-    <div class="steps">
-      <div>Подойти к стойке регистрации</div>
-      <div>Назвать команду</div>
-      <div>Получить бейдж</div>
-    </div>
+    <p class="event__lead">
+      <strong>Вход на территорию фестиваля бесплатный</strong>, <em>но предварительная онлайн-регистрация обязательна для всех гостей</em>.
+    </p>
 
-    <div class="quote">Хороший интерфейс начинается с понятной структуры.</div>
-    <div class="event-date">26 сентября 2026, 10:00</div>
-    <div class="contacts">Оргкомитет: hello@example.com</div>
+    <section class="event__section">
+      <h2 class="event__subtitle">Что взять с собой</h2>
+      <ul class="event__items">
+        <li class="event__item">Бутылка воды</li>
+        <li class="event__item">Заряженный телефон</li>
+        <li class="event__item">Удобная обувь</li>
+      </ul>
+    </section>
+
+    <section class="event__section">
+      <h2 class="event__subtitle">Порядок регистрации</h2>
+      <ol class="event__steps">
+        <li class="event__step">Заполнить форму</li>
+        <li class="event__step">Получить письмо</li>
+        <li class="event__step">Показать QR-код на входе</li>
+      </ol>
+    </section>
+
+    <blockquote class="event__quote">
+      <p class="event__quote-text">
+        «Отличная атмосфера, живая музыка и продуманная навигация — один из лучших осенних выходных в городе».
+      </p>
+      <footer class="event__quote-footer">
+        — <cite class="event__cite">Завьялов Максим, участник фестиваля 2025 года</cite>
+      </footer>
+    </blockquote>
+
+    <p class="event__date">
+      Дата и время начала:
+      <time class="event__time" datetime="2026-10-12T11:00">12 октября 2026, 11:00</time>
+    </p>
+
+    <address class="event__contact">
+      Оргкомитет:
+      <a class="event__email" href="mailto:city@example.com">city@example.com</a>
+    </address>
   </main>
 </body>
 </html>
